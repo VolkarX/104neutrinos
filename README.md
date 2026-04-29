@@ -1,8 +1,8 @@
 # 104neutrinos
 
-⚠️ **AVERTISSEMENT : Ce programme est un projet réalisé dans le cadre de la scolarité à Epitech. Conformément au règlement de l'école (politique anti-triche et norme), il est strictement interdit de réutiliser, copier ou s'inspirer de ce code pour vos propres projets. Tout plagiat est sanctionnable (généralement par la note de -42).**
+**⚠️ AVERTISSEMENT : Ce programme est un projet Epitech. Il est strictement interdit de le réutiliser, de le cloner ou de s'en inspirer pour un de vos rendus académiques sous peine de sanctions pour plagiat (cheat).**
 
-## Description
+## 📝 Description
 
 Le projet **104neutrinos** est un outil mathématique écrit en Python permettant d'ajouter dynamiquement de nouvelles observations à des grandeurs statistiques existantes sans avoir besoin de conserver en mémoire toutes les valeurs précédentes.
 
@@ -13,12 +13,7 @@ Lorsqu'une nouvelle valeur est ajoutée, le programme actualise et affiche :
 - La moyenne quadratique (Root mean square)
 - La moyenne harmonique (Harmonic mean)
 
-## Prérequis
-
-- Python 3.x
-- GNU Make
-
-## Installation et Compilation
+## 🛠️ Compilation
 
 Pour créer l'exécutable à partir du code source, utilisez simplement le `Makefile` fourni :
 
@@ -33,7 +28,7 @@ make clean
 make fclean
 ```
 
-## Utilisation
+## 🚀 Utilisation
 
 Le programme prend en compte 4 arguments initiaux qui représentent les statistiques de départ :
 
@@ -60,3 +55,8 @@ END
 ```
 
 *Note : Toute saisie invalide, argument textuel au démarrage, ou valeurs ne respectant pas les règles mathématiques (comme `h = 0` par exemple) entraîne le code de sortie `84` (norme d'erreur Epitech) et affiche un message d'aide.*
+
+## ⚙️ ⚙️ Prérequis
+
+- Python 3.x
+- GNU Make
